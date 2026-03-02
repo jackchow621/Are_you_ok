@@ -1,0 +1,5 @@
+# run frontend
+cd areyouok-uniapp
+npm install
+npm run dev:h5        # H5 预览
+npm run dev:mp-weixin # 微信小程序（需配合微信开发者工具）
